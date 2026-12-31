@@ -1,0 +1,1 @@
+var e={yearly:`$26.99`,monthly:`$4.49`};function t(e){let t=Number(e.replace(/[^0-9.]/g,``));return`${e.replace(/[0-9.,\s]/g,``)}${(t/12).toFixed(2)}`}var n=e=>(r??=new Intl.DateTimeFormat(void 0,{day:`numeric`,month:`short`})).format(e),r=null;export{t as n,n as r,e as t};

@@ -1,0 +1,1 @@
+import{tt as e}from"./usage-DZ8CbOoJ.js";var t=e()(e=>({on:!1,set:t=>e({on:t})}));export{t};

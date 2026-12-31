@@ -1,0 +1,1 @@
+import{t as e}from"./Still-5I7U4KB4.js";import"./Runner-BlT_fRBK.js";import{g as t}from"./usage-DZ8CbOoJ.js";var n=t();function r({skill:t,children:r}){return n.jsxs(`section`,{className:`wo-hero`,children:[n.jsx(e,{skill:t,className:`wo-hero-pic`}),n.jsx(`div`,{className:`wo-hero-text`,children:r})]})}export{r as t};

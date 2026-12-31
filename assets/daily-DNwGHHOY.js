@@ -1,0 +1,1 @@
+var e=`Name that build`;export{e as t};
